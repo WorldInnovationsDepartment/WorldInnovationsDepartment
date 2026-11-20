@@ -19,9 +19,9 @@ I'm Chief AI Officer at [YTC](https://ytc.company) in Kyiv, shipping production 
 #### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Before the Humanoid](https://danylovorvul.com/blog/before-the-humanoid/)
+- [The spreadsheet I didn&#39;t open](https://danylovorvul.com/blog/the-spreadsheet-i-didnt-open/)
 - [Technically My Father](https://danylovorvul.com/blog/technically-my-father/)
 - [I Am Scared to Open This PR](https://danylovorvul.com/blog/scared-to-open-this-pr/)
 - [Do Not Wish Me Luck](https://danylovorvul.com/blog/do-not-wish-me-luck/)
-- [Mind the Mug](https://danylovorvul.com/blog/mind-the-mug/)
-- [Monkey See, Monkey Do](https://danylovorvul.com/blog/monkey-see-monkey-do/)
 <!-- BLOG-POST-LIST:END -->
