@@ -4,9 +4,9 @@ Co-founder and Chief AI Officer at [YTC](https://ytc.company), Kyiv.
 
 **I give CEOs and CTOs one accountable AI owner: in 90 days your AI pilots get a ship-or-kill decision, the first one goes live, and you keep the system that runs it.**
 
-1. **2-week AI audit:** every pilot ranked, a kill list, one workflow chosen with a baseline.
-2. **90-day production proof:** YTC's team ships it, or we stop it on purpose and write down why.
-3. **Fractional CAIO:** monthly steering, a use-case registry, AI usage rules and a new workflow each quarter. The same system we run at YTC.
+1. **2-week AI audit:** every pilot ranked, a kill list, target workflows chosen with baselines.
+2. **90-day production proof:** YTC's team ships them as AI systems, in your product or in your operations, or we stop them on purpose and write down why.
+3. **Fractional CAIO:** monthly steering, a use-case registry, AI usage rules and new workflows each quarter. The same system we run at YTC.
 
 **Proof:** a US startup lost six months trying to build an AI team. We shipped its investor demo on time, the round closed, and it is now valued above $100M.
 
