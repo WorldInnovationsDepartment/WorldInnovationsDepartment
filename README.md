@@ -8,7 +8,7 @@ Co-founder and Chief AI Officer at [YTC](https://ytc.company), Kyiv.
 2. **90-day production proof:** YTC's team ships it, or we stop it on purpose and write down why.
 3. **Fractional CAIO:** monthly steering, a use-case registry, AI usage rules and a new workflow each quarter. The same system we run at YTC.
 
-**Proof:** a US startup lost six months trying to build an AI team. We shipped its investor demo on time, the round closed, and it is now valued above $30M.
+**Proof:** a US startup lost six months trying to build an AI team. We shipped its investor demo on time, the round closed, and it is now valued above $100M.
 
 **[→ Book a call](https://calendar.notion.so/meet/danylovorvul/ytc)** or email [danylo@ytc.company](mailto:danylo@ytc.company)
 
