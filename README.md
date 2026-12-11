@@ -14,8 +14,8 @@ Co-founder and Chief AI Officer at [YTC](https://ytc.company), Kyiv.
 
 #### Open source you can use
 
-<img src="assets/icons/exoglia.svg" width="20" height="20" alt="" align="absmiddle"> **[Exoglia](https://github.com/WorldInnovationsDepartment/exoglia):** your plan and metrics in an Obsidian vault, run by one CLI and your agents.<br>
 <img src="assets/icons/sendcast.svg" width="20" height="20" alt="" align="absmiddle"> **[Sendcast](https://github.com/WorldInnovationsDepartment/sendcast):** post to 34 social platforms from one small app you host yourself, with an MCP server for your agents.
+<img src="assets/icons/exoglia.svg" width="20" height="20" alt="" align="absmiddle"> **[Exoglia](https://github.com/WorldInnovationsDepartment/exoglia):** your plan and metrics in an Obsidian vault, run by one CLI and your agents.<br>
 
 #### Also
 
