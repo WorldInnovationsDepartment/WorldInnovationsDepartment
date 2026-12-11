@@ -27,9 +27,9 @@ Co-founder and Chief AI Officer at [YTC](https://ytc.company), Kyiv.
 #### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Stop Reinventing the Wheel](https://danylovorvul.com/blog/how-to-stop-reinventing-the-wheel/)
 - [How my company turns individual AI know-how into shared skills](https://danylovorvul.com/blog/how-my-company-turns-individual-ai-know-how-into-shared-skills/)
 - [4 GB of RAM to Schedule a Post](https://danylovorvul.com/blog/meet-sendcast/)
 - [Google Removed the Search Button](https://danylovorvul.com/blog/google-removed-the-search-button/)
 - [Read the Book, Then Wrestle It](https://danylovorvul.com/blog/read-the-book-then-wrestle-it/)
-- [Before the Humanoid](https://danylovorvul.com/blog/before-the-humanoid/)
 <!-- BLOG-POST-LIST:END -->
