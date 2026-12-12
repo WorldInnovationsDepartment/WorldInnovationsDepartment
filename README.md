@@ -18,6 +18,17 @@ Co-founder and Chief AI Officer at [YTC](https://ytc.company), Kyiv.
 
 <img src="assets/icons/exoglia.svg" width="20" height="20" alt="" align="absmiddle"> **[Exoglia](https://github.com/WorldInnovationsDepartment/exoglia):** your plan and metrics in an Obsidian vault, run by one CLI and your agents.<br>
 
+<details>
+<summary><b>Useful <a href="https://herdr.dev">Herdr</a> mods I made</b></summary>
+<br>
+
+<img src="assets/icons/herdr-agents-brief.svg" width="20" height="20" alt="" align="absmiddle"> **[herdr-agents-brief](https://github.com/WorldInnovationsDepartment/herdr-agents-brief):** a sidebar that names AI agents by task and shows the ones waiting for you first.<br>
+<img src="assets/icons/herdr-limits.svg" width="20" height="20" alt="" align="absmiddle"> **[herdr-limits](https://github.com/WorldInnovationsDepartment/herdr-limits):** the 5-hour and weekly limits of every Claude, Codex and agy account, in one strip.<br>
+<img src="assets/icons/herdr-respawn.svg" width="20" height="20" alt="" align="absmiddle"> **[herdr-respawn](https://github.com/WorldInnovationsDepartment/herdr-respawn):** brings agent sessions back after a restart, each in its own account.<br>
+<img src="assets/icons/herdr-obsidian-links.svg" width="20" height="20" alt="" align="absmiddle"> **[herdr-obsidian-links](https://github.com/WorldInnovationsDepartment/herdr-obsidian-links):** Cmd-click a Markdown path in the terminal and it opens in Obsidian, not your code editor.
+
+</details>
+
 #### Also
 
 <img src="assets/icons/research.svg" width="20" height="20" alt="" align="absmiddle"> **PhD research:** keeping LLM coding agents inside a repo's architecture. The agent's dependency plan gets checked against the repo's own import contracts before any code is written.<br>
