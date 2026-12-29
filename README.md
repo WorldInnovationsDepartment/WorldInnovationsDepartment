@@ -39,9 +39,9 @@ Co-founder and Chief AI Officer at [YTC](https://ytc.company), Kyiv.
 #### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Zeitlas: AI. What&#39;s Hype and What&#39;s Real Going Into 2027](https://danylovorvul.com/blog/zeitlas-ai/)
+- [Zeitlas: Music. Which Electronic Genres Are Rising Into 2027](https://danylovorvul.com/blog/zeitlas-music/)
+- [Zeitlas: Cultures. The Internet Subcultures Forming Right Now](https://danylovorvul.com/blog/zeitlas-culture/)
 - [I Opened It](https://danylovorvul.com/blog/i-opened-it/)
 - [MCP Can&#39;t Carry a File](https://danylovorvul.com/blog/mcp-cant-carry-a-file/)
-- [How to Stop Reinventing the Wheel](https://danylovorvul.com/blog/how-to-stop-reinventing-the-wheel/)
-- [How my company turns individual AI know-how into shared skills](https://danylovorvul.com/blog/how-my-company-turns-individual-ai-know-how-into-shared-skills/)
-- [4 GB of RAM to Schedule a Post](https://danylovorvul.com/blog/meet-sendcast/)
 <!-- BLOG-POST-LIST:END -->
